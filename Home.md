@@ -1,5 +1,5 @@
-# <b>消息</b>
+Believe it or not, there are still public servers available and a server build that updates the list.
 
-您有一个项目是转发我的!现在这个项目不允许在网络上传播! 请及时删除并联系我 QQ734871221
-You have a project that is forwarded to me! Now this project is not allowed to spread on the network! Please delete and contact me QQ734871221 in time.
+https://shogoservers.com/
 
+![image](https://github.com/jsj2008/lithtech/assets/11428567/83547bdc-11ac-44bc-aea7-f485aa411bfd)
